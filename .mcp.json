@@ -1,0 +1,718 @@
+{
+  "mcpServers": {
+    "mfc_ca_apikey": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY:-}"
+      }
+    },
+    "mfc_admin_apikey": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/admin/v2",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY:-}"
+      }
+    },
+    "mfc_ca_01": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_01:-}"
+      }
+    },
+    "mfc_ca_02": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_02:-}"
+      }
+    },
+    "mfc_ca_03": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_03:-}"
+      }
+    },
+    "mfc_ca_04": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_04:-}"
+      }
+    },
+    "mfc_ca_05": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_05:-}"
+      }
+    },
+    "mfc_ca_06": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_06:-}"
+      }
+    },
+    "mfc_ca_07": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_07:-}"
+      }
+    },
+    "mfc_ca_08": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_08:-}"
+      }
+    },
+    "mfc_ca_09": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_09:-}"
+      }
+    },
+    "mfc_ca_10": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_10:-}"
+      }
+    },
+    "mfc_ca_11": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_11:-}"
+      }
+    },
+    "mfc_ca_12": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_12:-}"
+      }
+    },
+    "mfc_ca_13": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_13:-}"
+      }
+    },
+    "mfc_ca_14": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_14:-}"
+      }
+    },
+    "mfc_ca_15": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_15:-}"
+      }
+    },
+    "mfc_ca_16": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_16:-}"
+      }
+    },
+    "mfc_ca_17": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_17:-}"
+      }
+    },
+    "mfc_ca_18": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_18:-}"
+      }
+    },
+    "mfc_ca_19": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_19:-}"
+      }
+    },
+    "mfc_ca_20": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_20:-}"
+      }
+    },
+    "mfc_ca_21": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_21:-}"
+      }
+    },
+    "mfc_ca_22": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_22:-}"
+      }
+    },
+    "mfc_ca_23": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_23:-}"
+      }
+    },
+    "mfc_ca_24": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_24:-}"
+      }
+    },
+    "mfc_ca_25": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_25:-}"
+      }
+    },
+    "mfc_ca_26": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_26:-}"
+      }
+    },
+    "mfc_ca_27": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_27:-}"
+      }
+    },
+    "mfc_ca_28": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_28:-}"
+      }
+    },
+    "mfc_ca_29": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_29:-}"
+      }
+    },
+    "mfc_ca_30": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_30:-}"
+      }
+    },
+    "mfc_ca_31": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_31:-}"
+      }
+    },
+    "mfc_ca_32": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_32:-}"
+      }
+    },
+    "mfc_ca_33": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_33:-}"
+      }
+    },
+    "mfc_ca_34": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_34:-}"
+      }
+    },
+    "mfc_ca_35": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_35:-}"
+      }
+    },
+    "mfc_ca_36": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_36:-}"
+      }
+    },
+    "mfc_ca_37": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_37:-}"
+      }
+    },
+    "mfc_ca_38": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_38:-}"
+      }
+    },
+    "mfc_ca_39": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_39:-}"
+      }
+    },
+    "mfc_ca_40": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_40:-}"
+      }
+    },
+    "mfc_ca_41": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_41:-}"
+      }
+    },
+    "mfc_ca_42": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_42:-}"
+      }
+    },
+    "mfc_ca_43": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_43:-}"
+      }
+    },
+    "mfc_ca_44": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_44:-}"
+      }
+    },
+    "mfc_ca_45": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_45:-}"
+      }
+    },
+    "mfc_ca_46": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_46:-}"
+      }
+    },
+    "mfc_ca_47": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_47:-}"
+      }
+    },
+    "mfc_ca_48": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_48:-}"
+      }
+    },
+    "mfc_ca_49": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_49:-}"
+      }
+    },
+    "mfc_ca_50": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_50:-}"
+      }
+    },
+    "mfc_ca_51": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_51:-}"
+      }
+    },
+    "mfc_ca_52": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_52:-}"
+      }
+    },
+    "mfc_ca_53": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_53:-}"
+      }
+    },
+    "mfc_ca_54": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_54:-}"
+      }
+    },
+    "mfc_ca_55": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_55:-}"
+      }
+    },
+    "mfc_ca_56": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_56:-}"
+      }
+    },
+    "mfc_ca_57": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_57:-}"
+      }
+    },
+    "mfc_ca_58": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_58:-}"
+      }
+    },
+    "mfc_ca_59": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_59:-}"
+      }
+    },
+    "mfc_ca_60": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_60:-}"
+      }
+    },
+    "mfc_ca_61": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_61:-}"
+      }
+    },
+    "mfc_ca_62": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_62:-}"
+      }
+    },
+    "mfc_ca_63": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_63:-}"
+      }
+    },
+    "mfc_ca_64": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_64:-}"
+      }
+    },
+    "mfc_ca_65": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_65:-}"
+      }
+    },
+    "mfc_ca_66": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_66:-}"
+      }
+    },
+    "mfc_ca_67": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_67:-}"
+      }
+    },
+    "mfc_ca_68": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_68:-}"
+      }
+    },
+    "mfc_ca_69": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_69:-}"
+      }
+    },
+    "mfc_ca_70": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_70:-}"
+      }
+    },
+    "mfc_ca_71": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_71:-}"
+      }
+    },
+    "mfc_ca_72": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_72:-}"
+      }
+    },
+    "mfc_ca_73": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_73:-}"
+      }
+    },
+    "mfc_ca_74": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_74:-}"
+      }
+    },
+    "mfc_ca_75": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_75:-}"
+      }
+    },
+    "mfc_ca_76": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_76:-}"
+      }
+    },
+    "mfc_ca_77": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_77:-}"
+      }
+    },
+    "mfc_ca_78": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_78:-}"
+      }
+    },
+    "mfc_ca_79": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_79:-}"
+      }
+    },
+    "mfc_ca_80": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_80:-}"
+      }
+    },
+    "mfc_ca_81": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_81:-}"
+      }
+    },
+    "mfc_ca_82": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_82:-}"
+      }
+    },
+    "mfc_ca_83": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_83:-}"
+      }
+    },
+    "mfc_ca_84": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_84:-}"
+      }
+    },
+    "mfc_ca_85": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_85:-}"
+      }
+    },
+    "mfc_ca_86": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_86:-}"
+      }
+    },
+    "mfc_ca_87": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_87:-}"
+      }
+    },
+    "mfc_ca_88": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_88:-}"
+      }
+    },
+    "mfc_ca_89": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_89:-}"
+      }
+    },
+    "mfc_ca_90": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_90:-}"
+      }
+    },
+    "mfc_ca_91": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_91:-}"
+      }
+    },
+    "mfc_ca_92": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_92:-}"
+      }
+    },
+    "mfc_ca_93": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_93:-}"
+      }
+    },
+    "mfc_ca_94": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_94:-}"
+      }
+    },
+    "mfc_ca_95": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_95:-}"
+      }
+    },
+    "mfc_ca_96": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_96:-}"
+      }
+    },
+    "mfc_ca_97": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_97:-}"
+      }
+    },
+    "mfc_ca_98": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_98:-}"
+      }
+    },
+    "mfc_ca_99": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_99:-}"
+      }
+    },
+    "mfc_ca_100": {
+      "type": "http",
+      "url": "https://beta.mcp.developers.biz.moneyforward.com/mcp/ca/v3",
+      "headers": {
+        "Mf-API-Key": "${MF_API_KEY_100:-}"
+      }
+    }
+  }
+}

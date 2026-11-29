@@ -1,0 +1,19 @@
+# Claude Code: 個人用の設定と監査ログはコミットしない
+.claude/settings.local.json
+.claude/logs/
+
+# 認証情報（リポジトリに置かない）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+credentials*.json
+service-account*.json
+client_secret*.json
+
+# 渡す資料（領収書・明細など）はコミットしない
+files/*
+!files/.gitkeep

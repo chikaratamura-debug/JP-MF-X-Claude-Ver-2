@@ -1,0 +1,9 @@
+# 設定ファイルの担当者。ここに載ったファイルの変更は、担当者の承認が無いと main に入らない
+# （GitHub の main の保護で「Require review from Code Owners」をオンにしたときに効く）。
+# 担当者は、事務所の管理責任者の GitHub アカウントに書き換える。
+/.claude/        @masaakihorisawa
+/.github/        @masaakihorisawa
+/CLAUDE.md       @masaakihorisawa
+/.mcp.json       @masaakihorisawa
+/.gitignore      @masaakihorisawa
+/tools/          @masaakihorisawa
